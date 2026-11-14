@@ -45,31 +45,21 @@ I build dependable Python services and evidence-grounded AI applications, from h
 
 ## Featured work
 
-<table>
-  <tr>
-    <td valign="middle">
-      <a href="https://github.com/iamswayam/incidentweave">
-        <img src="https://raw.githubusercontent.com/iamswayam/incidentweave/main/docs/assets/IW-logo.png" height="30" align="middle" alt="IncidentWeave logo" />
-      </a>
-      &nbsp;&nbsp;<a href="https://github.com/iamswayam/incidentweave"><strong>IncidentWeave</strong></a>
-    </td>
-    <td align="right" valign="middle">
-      <a href="https://github.com/iamswayam/incidentweave">
-        <img src="https://img.shields.io/github/stars/iamswayam/incidentweave?style=flat-square&logo=github&label=stars" alt="IncidentWeave GitHub stars" />
-      </a>
-    </td>
-  </tr>
-</table>
+### [IncidentWeave](https://github.com/iamswayam/incidentweave)
+[![GitHub stars](https://img.shields.io/github/stars/iamswayam/incidentweave?style=flat-square&logo=github&label=stars)](https://github.com/iamswayam/incidentweave)
 
-Repository-aware AI incident investigation platform that retrieves and validates code evidence before LLM generation.
+A repository-aware AI investigation platform that retrieves and validates code evidence before generating answers.
 
-- **Repository intelligence and hybrid retrieval:** Built Python repository ingestion and indexing, combining pgvector semantic search with PostgreSQL full-text search and Reciprocal Rank Fusion (RRF).
-- **Retrieval evaluation and optimization:** Built a reproducible evaluation harness and compared chunking strategies, BM25, PostgreSQL full-text search, test-file ranking, Gemini embedding task types, and answerability filtering.
-- **Cross-repository evaluation:** Established retrieval fixtures and smoke gates for **3 repositories**. The latest smoke run passed **14/14 answerable Hit@5 checks**. Qualified **7 further repositories** for downstream evaluation.
-- **Evidence-grounded investigation:** Implemented evidence-sufficiency checks, guarded Gemini-powered investigation workflows, validated citations, and persistent investigation and audit records.
-- **Multi-provider reliability:** Implemented an optional, default-off Groq generation fallback with bounded retries, provider-specific rate limits, cooldowns, structured-output validation, and provider health monitoring.
+| **RETRIEVAL** | **EVALUATION** | **CROSS-REPOSITORY** |
+| :---: | :---: | :---: |
+| 84.8% Hit@5 · 0.6737 MRR | 33 answerable questions | 14/14 answerable checks |
 
-`Python` `FastAPI` `PostgreSQL` `pgvector` `Gemini` `Groq` `LangGraph` `MCP`
+**Highlights**
+- **Hybrid retrieval:** Combines pgvector semantic search with PostgreSQL full-text search using Reciprocal Rank Fusion.
+- **Evidence-grounded investigations:** Uses evidence-sufficiency checks, validated citations, and persistent investigation and audit records.
+- **Evaluation and reliability:** Includes reproducible evaluation and smoke gates, plus an optional default-off Groq fallback with bounded retries and structured-output validation.
+
+`Python` · `FastAPI` · `PostgreSQL` · `pgvector` · `Gemini` · `Groq` · `LangGraph` · `MCP`
 
 ## GitHub activity
 
