@@ -32,7 +32,7 @@ I build dependable Python services and evidence-grounded AI applications, from h
 
 <p align="center">
   <sub><strong>BACKEND · DATA · DELIVERY</strong></sub><br />
-  <img src="https://skillicons.dev/icons?i=python,fastapi,django,postgres,mysql,redis,docker,aws,git,githubactions&theme=dark&perline=10" alt="Python, FastAPI, Django, PostgreSQL, MySQL, Redis, Docker, AWS, Git, GitHub Actions" />
+  <img src="https://skillicons.dev/icons?i=python,fastapi,django,postgres,mysql,redis,docker,aws,git,githubactions&theme=dark&perline=10" alt="Python, FastAPI, Django, PostgreSQL, MySQL, Redis, Docker, AWS, Git, and GitHub Actions" />
 </p>
 
 ## Recent impact
@@ -41,7 +41,7 @@ I build dependable Python services and evidence-grounded AI applications, from h
 - Developed a document-grounded SOP assistant that reduced agent onboarding time by **70%**.
 - Introduced an asynchronous FastAPI gateway handling **25,000+ external API calls daily**, reducing dispatch latency by **15%**.
 - Improved peak-load vendor filtering through PostgreSQL indexing and query tuning, reducing response latency by **30%**.
-- Built IncidentWeave, a repository-aware RAG investigation platform. Its hybrid retrieval baseline achieved **84.8% Hit@5 and 0.6737 MRR** across **33 answerable development questions** from **3 evaluation repositories**.
+- Built IncidentWeave, a repository-aware RAG investigation platform. Across its v1 and v2 development evaluations, hybrid retrieval achieved **77.8% pooled Hit@5 (119/153)** and approximately **0.557 MRR@5** across **7 repositories**.
 
 ## Featured work
 
@@ -52,7 +52,9 @@ A repository-aware AI investigation platform that retrieves and validates code e
 
 | **RETRIEVAL** | **EVALUATION** | **CROSS-REPOSITORY** |
 | :---: | :---: | :---: |
-| 84.8% Hit@5 · 0.6737 MRR | 33 answerable questions | 14/14 answerable checks |
+| 77.8% pooled Hit@5 · ≈0.557 MRR@5 | 153 answerable questions (v1 + v2) | 7 repositories (3 v1 + 4 v2) |
+
+<sub>Combined development summary: Hit@5 is pooled across both scorecards; MRR@5 is weighted by answerable-question count and approximate because the published v2 MRR is rounded. These are development results, not held-out results.</sub>
 
 **Highlights**
 - **Hybrid retrieval:** Combines pgvector semantic search with PostgreSQL full-text search using Reciprocal Rank Fusion.
