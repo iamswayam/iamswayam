@@ -1,81 +1,140 @@
-<div align="center">
+ <div align="center">
 
 # Hi, I'm Swayam
 
-### GenAI & Backend Engineer
+### Applied AI Engineer | Generative AI · RAG · Backend Systems
 
-I build dependable Python services and evidence-grounded AI applications, from high-volume operational APIs to repository-aware AI systems that connect answers to verifiable source code.
+I build production-oriented AI applications and dependable Python backend systems, with a focus on retrieval-augmented generation, LLM orchestration, evidence-grounded workflows, and scalable APIs.
 
-[LinkedIn](https://linkedin.com/in/iamswayam) · [Email](mailto:official.swayam@gmail.com) · [Featured work](#featured-work)
+[LinkedIn](https://linkedin.com/in/iamswayam) · [Email](mailto:official.swayam@gmail.com) · [GitHub](https://github.com/iamswayam)
 
 </div>
 
-<br />
+---
 
 ## Engineering at a glance
 
-| **EXPERIENCE**<br>3+ years in software engineering | **FOCUS**<br>GenAI · RAG · AI workflows | **FOUNDATION**<br>Python · FastAPI · Django · PostgreSQL |
-| :------------------------------------------------: | :-------------------------------------: | :----------------------------------------------------: |
+| EXPERIENCE | FOCUS | FOUNDATION |
+|:---:|:---:|:---:|
+| **3+ years** in software engineering | Applied AI · RAG · LLM systems | Python · FastAPI · Django · PostgreSQL |
 
-<p align="center">
-  <sub><strong>APPLIED AI</strong></sub><br />
-  <img src="https://img.shields.io/badge/RAG-7C3AED?style=flat-square" alt="Retrieval-augmented generation" />
-  <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude" />
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI" />
-  <img src="https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" />
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangGraph" />
-  <img src="https://img.shields.io/badge/LangSmith-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangSmith" />
-  <img src="https://img.shields.io/badge/MCP-6B7280?style=flat-square" alt="Model Context Protocol" />
+## 🧠 Applied AI & LLM Engineering
+
+<p align="left">
+  <img src="https://img.shields.io/badge/RAG-5B4BDB?style=for-the-badge" alt="RAG" />
+  <img src="https://img.shields.io/badge/Hybrid_Retrieval-405D72?style=for-the-badge" alt="Hybrid Retrieval" />
+  <img src="https://img.shields.io/badge/LLM_Orchestration-6C5CE7?style=for-the-badge" alt="LLM Orchestration" />
+  <img src="https://img.shields.io/badge/Model_Routing-34495E?style=for-the-badge" alt="Model Routing" />
+  <img src="https://img.shields.io/badge/AI_Workflows-2874A6?style=for-the-badge" alt="AI Workflows" />
 </p>
 
-<p align="center">
-  <sub><strong>BACKEND · DATA · DELIVERY</strong></sub><br />
-  <img src="https://skillicons.dev/icons?i=python,fastapi,django,postgres,mysql,redis,docker,aws,git,githubactions&theme=dark&perline=10" alt="Python, FastAPI, Django, PostgreSQL, MySQL, Redis, Docker, AWS, Git, and GitHub Actions" />
+<p align="left">
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
+  <img src="https://img.shields.io/badge/MCP-555555?style=for-the-badge" alt="Model Context Protocol" />
 </p>
 
-## Recent impact
+## 🔎 Retrieval, Evaluation & Document AI
+
+<p align="left">
+  <img src="https://img.shields.io/badge/pgvector-336791?style=for-the-badge" alt="pgvector" />
+  <img src="https://img.shields.io/badge/Full--Text_Search-405D72?style=for-the-badge" alt="PostgreSQL Full-Text Search" />
+  <img src="https://img.shields.io/badge/Reranking-405D72?style=for-the-badge" alt="Reranking" />
+  <img src="https://img.shields.io/badge/RRF-405D72?style=for-the-badge" alt="Reciprocal Rank Fusion" />
+  <img src="https://img.shields.io/badge/Cohere-39594D?style=for-the-badge&logo=cohere&logoColor=white" alt="Cohere" />
+  <img src="https://img.shields.io/badge/Docling-2D6A4F?style=for-the-badge" alt="Docling" />
+  <img src="https://img.shields.io/badge/Amazon_Textract-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="Amazon Textract" />
+</p>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/DeepEval-6C5CE7?style=for-the-badge" alt="DeepEval" />
+  <img src="https://img.shields.io/badge/RAGAS-2874A6?style=for-the-badge" alt="RAGAS" />
+  <img src="https://img.shields.io/badge/ranx-34495E?style=for-the-badge" alt="ranx" />
+  <img src="https://img.shields.io/badge/Promptfoo-555555?style=for-the-badge" alt="Promptfoo" />
+</p>
+
+## ⚙️ Backend, Data & Infrastructure
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,django,postgres,mysql,redis,docker,aws,git,githubactions&perline=10" alt="Python, FastAPI, Django, PostgreSQL, MySQL, Redis, Docker, AWS, Git and GitHub Actions" />
+</p>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Django_REST_Framework-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django REST Framework" />
+  <img src="https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white" alt="Celery" />
+  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" />
+</p>
+
+---
+
+## 💼 Selected Engineering Impact
+
+### Enterprise AI & RAG
+
+- Contributed to a multi-tenant enterprise RAG platform built with **AWS Bedrock, FastAPI, PostgreSQL, and pgvector**, supporting **600,000+ monthly queries**.
+- Worked on hybrid retrieval, reranking, version-aware retrieval, and identifier-focused search, reaching **0.86 Hit@5** and **0.89 Exact-Identifier Recall** in offline evaluation.
+- Improved policy-version handling through parent-child retrieval and deterministic OEM/as-of-date filtering; production stale-answer rates declined from **14% to 4%**.
+- Contributed to a verify-before-release LLM workflow achieving **0.90 faithfulness** in offline evaluation and **80% SME audit acceptance** in production.
+- Helped reduce median policy-answer time from **5.5 minutes to 3 minutes** — a **45% reduction** against the documented baseline.
+
+### Backend Engineering & Operations
 
 - Built backend APIs and vendor-assignment workflows for a roadside-assistance platform handling **3,500+ daily cases** across **12 automotive brands**.
 - Developed a document-grounded SOP assistant that reduced agent onboarding time by **70%**.
 - Introduced an asynchronous FastAPI gateway handling **25,000+ external API calls daily**, reducing dispatch latency by **15%**.
 - Improved peak-load vendor filtering through PostgreSQL indexing and query tuning, reducing response latency by **30%**.
-- Built IncidentWeave, a repository-aware RAG investigation platform. Across its v1 and v2 development evaluations, hybrid retrieval achieved **77.8% pooled Hit@5 (119/153)** and approximately **0.557 MRR@5** across **7 repositories**.
 
-## Featured work
+---
+
+## 🚀 Featured Projects
 
 ### [IncidentWeave](https://github.com/iamswayam/incidentweave)
-[![GitHub stars](https://img.shields.io/github/stars/iamswayam/incidentweave?style=flat-square&logo=github&label=stars)](https://github.com/iamswayam/incidentweave)
 
-A repository-aware AI investigation platform that retrieves and validates code evidence before generating answers.
+**Repository-aware AI investigation platform**
 
-| **RETRIEVAL** | **EVALUATION** | **CROSS-REPOSITORY** |
-| :---: | :---: | :---: |
-| 77.8% pooled Hit@5 · ≈0.557 MRR@5 | 153 answerable questions (v1 + v2) | 7 repositories (3 v1 + 4 v2) |
+An evidence-grounded AI system for investigating software incidents through repository-aware retrieval, source-code analysis, and verifiable evidence.
 
-<sub>Combined development summary: Hit@5 is pooled across both scorecards; MRR@5 is weighted by answerable-question count and approximate because the published v2 MRR is rounded. These are development results, not held-out results.</sub>
+| RETRIEVAL | EVALUATION | REPOSITORY COVERAGE |
+|:---:|:---:|:---:|
+| **77.8% pooled Hit@5** | **153 answerable questions** | **7 repositories** |
+| ≈0.557 MRR@5 | v1 + v2 development evaluations | 3 v1 + 4 v2 |
 
-**Highlights**
-- **Hybrid retrieval:** Combines pgvector semantic search with PostgreSQL full-text search using Reciprocal Rank Fusion.
-- **Evidence-grounded investigations:** Uses evidence-sufficiency checks, validated citations, and persistent investigation and audit records.
-- **Evaluation and reliability:** Includes reproducible evaluation and smoke gates, plus an optional default-off Groq fallback with bounded retries and structured-output validation.
+**What it explores**
+
+- Hybrid retrieval combining **pgvector semantic search** and **PostgreSQL full-text search** through Reciprocal Rank Fusion.
+- Evidence-sufficiency checks, citation validation, and persistent investigation and audit records.
+- Reproducible evaluation and smoke gates.
+- Optional default-off Groq fallback with bounded retries and structured-output validation.
+
+<sub>Evaluation figures are combined development results, not held-out benchmark results or evidence of general production reliability.</sub>
 
 `Python` · `FastAPI` · `PostgreSQL` · `pgvector` · `Gemini` · `Groq` · `LangGraph` · `MCP`
 
-## GitHub activity
+### [OpsMind AI](https://github.com/iamswayam/opsmind-ai)
+
+**Internal operations copilot**
+
+A RAG-based assistant concept for querying operational SOPs, logs, and incident knowledge using a Python backend, vector retrieval, and an LLM.
+
+`Python` · `FastAPI` · `pgvector` · `Gemini`
+---
+
+## 📊 GitHub Activity
 
 <p align="center">
   <a href="https://github.com/iamswayam">
-    <img height="165" src="https://github-stats-extended.vercel.app/api?username=iamswayam&show_icons=true&hide_border=true&theme=transparent" alt="Swayam's GitHub statistics" />
+    <img height="165" src="https://github-stats-extended.vercel.app/api?username=iamswayam&show_icons=true&hide_border=true&theme=transparent" alt="GitHub statistics" />
   </a>
   <a href="https://github.com/iamswayam">
-    <img height="165" src="https://streak-stats.demolab.com?user=iamswayam&hide_border=true&theme=transparent" alt="Swayam's GitHub contribution streak" />
+    <img height="165" src="https://streak-stats.demolab.com?user=iamswayam&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
   </a>
 </p>
 
 <div align="center">
 
-<sub>Building dependable backend systems and applied AI products.</sub>
+**Building dependable backend systems and practical AI applications.**
 
 </div>
