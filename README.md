@@ -1,4 +1,4 @@
- <div align="center">
+<div align="center">
 
 # Hi, I'm Swayam
 
@@ -79,6 +79,7 @@ I build production-oriented AI applications and dependable Python backend system
 - Improved policy-version handling through parent-child retrieval and deterministic OEM/as-of-date filtering; production stale-answer rates declined from **14% to 4%**.
 - Contributed to a verify-before-release LLM workflow achieving **0.90 faithfulness** in offline evaluation and **80% SME audit acceptance** in production.
 - Helped reduce median policy-answer time from **5.5 minutes to 3 minutes** — a **45% reduction** against the documented baseline.
+- Established a frozen **620-question evaluation set** covering version traps, Indic queries, and unanswerable cases; used **ranx and DeepEval** for evaluation, **RAGAS** for metric exploration, and **Promptfoo** for leak and injection testing.
 
 ### Backend Engineering & Operations
 
@@ -120,6 +121,7 @@ An evidence-grounded AI system for investigating software incidents through repo
 A RAG-based assistant concept for querying operational SOPs, logs, and incident knowledge using a Python backend, vector retrieval, and an LLM.
 
 `Python` · `FastAPI` · `pgvector` · `Gemini`
+
 ---
 
 ## 📊 GitHub Activity
