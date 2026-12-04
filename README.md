@@ -98,10 +98,11 @@ I build production-oriented AI applications and dependable Python backend system
 
 An evidence-grounded AI system for investigating software incidents through repository-aware retrieval, source-code analysis, and verifiable evidence.
 
-| RETRIEVAL | EVALUATION | REPOSITORY COVERAGE |
+| RETRIEVAL | ANSWER QUALITY | CITATIONS |
 |:---:|:---:|:---:|
-| **77.8% pooled Hit@5** | **153 answerable questions** | **7 repositories** |
-| ≈0.557 MRR@5 | v1 + v2 development evaluations | 3 v1 + 4 v2 |
+| **Hit@5 77.8%** (153 questions) | **Faithfulness 0.991** | **99.2% valid** (498/502) |
+| **MRR@5 0.600** | **Answer Relevancy 0.963** | **100% grounded** (502/502) |
+
 
 **What it explores**
 
@@ -111,6 +112,7 @@ An evidence-grounded AI system for investigating software incidents through repo
 - Optional default-off Groq fallback with bounded retries and structured-output validation.
 
 <sub>Evaluation figures are combined development results, not held-out benchmark results or evidence of general production reliability.</sub>
+<sub>Combined v1+v2 development results — not held-out benchmark results. Answer quality scored by RAGAS with sonnet-5.5 judge.</sub>
 
 `Python` · `FastAPI` · `PostgreSQL` · `pgvector` · `Gemini` · `Groq` · `LangGraph` · `MCP`
 
