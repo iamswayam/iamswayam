@@ -116,13 +116,15 @@ An evidence-grounded AI system for investigating software incidents through repo
 
 `Python` · `FastAPI` · `PostgreSQL` · `pgvector` · `Gemini` · `Groq` · `LangGraph` · `MCP`
 
-### [OpsMind AI](https://github.com/iamswayam/opsmind-ai)
+### [STOCKK](https://github.com/iamswayam/STOCKK)
 
-**Internal operations copilot**
+**Evidence-first market research for Indian equities**
 
-A RAG-based assistant concept for querying operational SOPs, logs, and incident knowledge using a Python backend, vector retrieval, and an LLM.
+A research terminal bringing together market prices, charts and technical indicators, company fundamentals, and headline-only news. Figures include their source and timestamp.
 
-`Python` · `FastAPI` · `pgvector` · `Gemini`
+**Agentic research (in development):** A LangGraph agent designed to use the terminal’s data tools and return findings with citations to collected evidence. STOCKK is read-only and does not place orders.
+
+`Python` · `FastAPI` · `LangGraph (in development)` · `Preact` · `TypeScript`
 
 ---
 
