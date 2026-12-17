@@ -26,6 +26,7 @@ I build production-oriented AI applications and dependable Python backend system
   <img src="https://img.shields.io/badge/LLM_Orchestration-6C5CE7?style=for-the-badge" alt="LLM Orchestration" />
   <img src="https://img.shields.io/badge/Model_Routing-34495E?style=for-the-badge" alt="Model Routing" />
   <img src="https://img.shields.io/badge/AI_Workflows-2874A6?style=for-the-badge" alt="AI Workflows" />
+  <img src="https://img.shields.io/badge/Model_Fine--Tuning-6C5CE7?style=for-the-badge" alt="Model Fine-Tuning" />
 </p>
 
 <p align="left">
@@ -35,6 +36,9 @@ I build production-oriented AI applications and dependable Python backend system
   <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
   <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
   <img src="https://img.shields.io/badge/MCP-555555?style=for-the-badge" alt="Model Context Protocol" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/Gemma_3-4285F4?style=for-the-badge" alt="Gemma 3" />
 </p>
 
 ## 🔎 Retrieval, Evaluation & Document AI
@@ -116,15 +120,25 @@ An evidence-grounded AI system for investigating software incidents through repo
 
 `Python` · `FastAPI` · `PostgreSQL` · `pgvector` · `Gemini` · `Groq` · `LangGraph` · `MCP`
 
-### [STOCKK](https://github.com/iamswayam/STOCKK)
+### [RAG-Shield](https://github.com/iamswayam/rag-shield)
 
-**Evidence-first market research for Indian equities**
+**Source-aware security classifier for RAG systems**
 
-A research terminal bringing together market prices, charts and technical indicators, company fundamentals, and headline-only news. Figures include their source and timestamp.
+A lightweight classifier that screens user queries and retrieved context for direct or indirect prompt injection and PII exfiltration attempts.
 
-**Agentic research (in development):** A LangGraph agent designed to use the terminal’s data tools and return findings with citations to collected evidence. STOCKK is read-only and does not place orders.
+| BENIGN QUERY SCREENING | SAFE RECALL | OVERALL |
+|:---:|:---:|:---:|
+| **FPR 0.7692 → 0.0769** | **23.1% → 92.3%** | **Micro F1 0.103 → 0.306** |
 
-`Python` · `FastAPI` · `LangGraph (in development)` · `Preact` · `TypeScript`
+**What it explores**
+
+- Channel-aware classification of `user_query` and `retrieved_chunk` inputs.
+- Four-way labels: `SAFE`, `DIRECT_PROMPT_INJECTION`, `INDIRECT_RAG_INJECTION`, and `PII_EXFILTRATION_REQUEST`.
+- LoRA fine-tuning of Gemma 3 4B, with inference and evaluation scripts.
+
+<sub>Results are from a frozen, balanced 52-example holdout set—not evidence of production safety. Indirect-injection F1 was 0.000 on this benchmark.</sub>
+
+`Python` · `PyTorch` · `Gemma 3 4B` · `LoRA`
 
 ---
 
