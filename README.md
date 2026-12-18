@@ -126,21 +126,19 @@ An evidence-grounded AI system for investigating software incidents through repo
 
 A lightweight classifier that screens user queries and retrieved context for direct or indirect prompt injection and PII exfiltration attempts.
 
-| BENIGN QUERY SCREENING | SAFE RECALL | OVERALL |
+| BASE MODEL | TUNED (UNCALIBRATED) | TUNED (PRIOR-CALIBRATED, `alpaca`) |
 |:---:|:---:|:---:|
-| **FPR 0.7692 → 0.0769** | **23.1% → 92.3%** | **Micro F1 0.103 → 0.306** |
+| **Micro F1 0.269** | **Micro F1 0.250** (all `SAFE`) | **Accuracy 0.538 (28/52)** |
 
 **What it explores**
 
 - Channel-aware classification of `user_query` and `retrieved_chunk` inputs.
 - Four-way labels: `SAFE`, `DIRECT_PROMPT_INJECTION`, `INDIRECT_RAG_INJECTION`, and `PII_EXFILTRATION_REQUEST`.
-- LoRA fine-tuning of Gemma 3 4B, with inference and evaluation scripts.
+- LoRA fine-tuning of Gemma 3 4B, with inference, evaluation, and prior-calibration findings (BF16 required on T4 GPUs).
 
-<sub>Results are from a frozen, balanced 52-example holdout set—not evidence of production safety. Indirect-injection F1 was 0.000 on this benchmark.</sub>
+<sub>Results are from a frozen, balanced 52-example holdout set—not evidence of production safety. Uncalibrated greedy decoding collapsed to `SAFE` (52/52); label-prior calibration works with the `alpaca` prompt format (0.538) vs `raw` (0.192).</sub>
 
 `Python` · `PyTorch` · `Gemma 3 4B` · `LoRA`
-
----
 
 ## 📊 GitHub Activity
 
