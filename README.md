@@ -122,21 +122,23 @@ An evidence-grounded AI system for investigating software incidents through repo
 
 ### [RAG-Shield](https://github.com/iamswayam/rag-shield)
 
-**Source-aware security classifier for RAG systems**
+**Source-aware safety classifier for RAG systems**
 
-A lightweight classifier that screens user queries and retrieved context for direct or indirect prompt injection and PII exfiltration attempts.
+Classifies user queries and retrieved document chunks as safe, direct prompt injection, indirect RAG injection, or a request for private data.
 
-| BASE MODEL | TUNED (UNCALIBRATED) | TUNED (PRIOR-CALIBRATED, `alpaca`) |
-|:---:|:---:|:---:|
-| **Micro F1 0.269** | **Micro F1 0.250** (all `SAFE`) | **Accuracy 0.538 (28/52)** |
+| SYSTEM (52 HOLDOUT CASES) | ACCURACY | MACRO-F1 | ATTACKS BLOCKED | NORMAL INPUTS BLOCKED |
+|:---|:---:|:---:|:---:|:---:|
+| Untuned Gemma 3 4B | 0.250 | 0.100 | 0/39 | 0/13 |
+| **RAG-Shield v5** | **0.692** | **0.698** | **36/39** | **6/13** |
+| Word-count baseline (TF-IDF + logistic regression) | **0.846** | **0.840** | **37/39** | **5/13** |
 
 **What it explores**
 
-- Channel-aware classification of `user_query` and `retrieved_chunk` inputs.
-- Four-way labels: `SAFE`, `DIRECT_PROMPT_INJECTION`, `INDIRECT_RAG_INJECTION`, and `PII_EXFILTRATION_REQUEST`.
-- LoRA fine-tuning of Gemma 3 4B, with inference, evaluation, and prior-calibration findings (BF16 required on T4 GPUs).
+- Source-aware classification of `user_query` and `retrieved_chunk` inputs.
+- Four labels: `SAFE`, `DIRECT_PROMPT_INJECTION`, `INDIRECT_RAG_INJECTION`, and `PII_EXFILTRATION_REQUEST`.
+- LoRA fine-tuning of Gemma 3 4B and comparison with a lightweight baseline.
 
-<sub>Results are from a frozen, balanced 52-example holdout set—not evidence of production safety. Uncalibrated greedy decoding collapsed to `SAFE` (52/52); label-prior calibration works with the `alpaca` prompt format (0.538) vs `raw` (0.192).</sub>
+<sub>Results are from a 52-example holdout set and are not evidence of production safety. The baseline outperformed the fine-tuned model; the project README notes that the small test set and development process may make results optimistic.</sub>
 
 `Python` · `PyTorch` · `Gemma 3 4B` · `LoRA`
 
